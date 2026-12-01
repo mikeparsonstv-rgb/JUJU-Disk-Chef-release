@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>JUJU Disk Chef</title>
+    <link>https://github.com/mikeparsonstv-rgb/JUJU-Disk-Chef-release</link>
+    <description>Updates for JUJU Disk Chef (direct download).</description>
+    <language>en</language>
+    <!-- ITEMS -->
+  </channel>
+</rss>
