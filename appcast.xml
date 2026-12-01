@@ -6,5 +6,27 @@
     <description>Updates for JUJU Disk Chef (direct download).</description>
     <language>en</language>
     <!-- ITEMS -->
+    <item>
+      <title>Version 1.0.0 (1)</title>
+      <pubDate>Tue, 01 Dec 2026 10:32:46 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>JUJU Disk Chef 1.0</h3>
+<p>The first public release.</p>
+<ul>
+<li>Burn Audio CDs, MP3/AAC discs, data CDs and DVDs, Blu-ray and M-DISC archive sets, and disc images, from one window. The thermometer shows what fits; anything that doesn't moves to the next disc.</li>
+<li>Rehearse any burn with the laser off. Verify reads every file back from the reloaded disc.</li>
+<li>Copy Disc, Save Disc as Image (bit-exact, with a .sha256), Rip Audio CD with AccurateRip and MusicBrainz, and DVD-Video to YouTube H.264.</li>
+<li>Archive discs carry a README and SHA-256 manifest, with optional ASC MHL, PAR2 insurance, a spare disc per set and AES-256 encryption. Rescue reads damaged discs and repairs them from the recovery data.</li>
+<li>The Pantry catalogues every disc, so Find tells you which disc holds a file without a disc in the drive. Tags, Spotlight and backups.</li>
+<li>Recipes, Print Cover, Print on Disc, Burn a Music Playlist, Shortcuts actions and Finder Services.</li>
+<li>Updates arrive in the app (JUJU Disk Chef → Check for Updates…).</li>
+<li>Blu-ray and M-DISC BD writing is built but not yet tested on a Blu-ray drive: please try a BD-RE first.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Disk-Chef-release/releases/download/v1.0.0-1/JUJU-Disk-Chef-1.0.0-1.zip" type="application/octet-stream" sparkle:edSignature="HL7KhMU+6aZX2ZAiCqevnDC21FjW58WNVuUjl4F56PYln5c+t2JqMVP63D+zphkGs/pVcmOnUvrWJX9DZ+cGCA==" length="6707331"/>
+    </item>
   </channel>
 </rss>
